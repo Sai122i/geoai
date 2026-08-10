@@ -1,0 +1,14 @@
+geopandas
+shapely
+rasterio
+numpy
+pandas
+folium
+scikit-learn
+pyproj
+requests
+jupyter
+matplotlib
+flask
+joblib
+scipy
